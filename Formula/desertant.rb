@@ -4,7 +4,7 @@
 class Desertant < Formula
   desc "Runs Desert Ant Labs on-device models from the terminal"
   homepage "https://github.com/Desert-Ant-Labs/desert-ant-cli"
-  version "1.0.0"
+  version "1.0.1"
   license "MIT"
 
   base = "https://github.com/Desert-Ant-Labs/desert-ant-cli/releases/download/v#{version}"
@@ -12,18 +12,18 @@ class Desertant < Formula
   on_macos do
     on_arm do
       url "#{base}/desertant-darwin-arm64.tar.gz"
-      sha256 "0234e96279f3d665068a80877ff7327d1e84f47a089b34301b9e70a6d261fbba"
+      sha256 "e0083beb8c2bfa806454012a2fb04b613481b4fac22d509f8f3184a533d6c48e"
     end
   end
 
   on_linux do
     on_arm do
       url "#{base}/desertant-linux-arm64.tar.gz"
-      sha256 "b7a3f8855dda8be9961541e0f66ea259babf1b0e7c7e8c1413423b52cf153211"
+      sha256 "a78b96dff050861ce002dfb60f8e1db365c854a68a46aaa55384ed59f82757ca"
     end
     on_intel do
       url "#{base}/desertant-linux-x86_64.tar.gz"
-      sha256 "fac3959aa4b1b7bd587fa46e5b52b4de584cf4257417016451c9919ae3f8f7f3"
+      sha256 "53df9f0afa30fbb0d503653b0f3a69790fd0be4c95ac0d7b7f13a29885dde495"
     end
   end
 
