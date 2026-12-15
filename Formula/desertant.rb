@@ -4,7 +4,7 @@
 class Desertant < Formula
   desc "Runs Desert Ant Labs on-device models from the terminal"
   homepage "https://github.com/Desert-Ant-Labs/desert-ant-cli"
-  version "0.8.0"
+  version "1.0.0"
   license "MIT"
 
   base = "https://github.com/Desert-Ant-Labs/desert-ant-cli/releases/download/v#{version}"
@@ -12,18 +12,18 @@ class Desertant < Formula
   on_macos do
     on_arm do
       url "#{base}/desertant-darwin-arm64.tar.gz"
-      sha256 "f6a9da404ff2d3653e5e92c6cdf8bd0ea67eed83c964a230b702980ef70a7dad"
+      sha256 "0234e96279f3d665068a80877ff7327d1e84f47a089b34301b9e70a6d261fbba"
     end
   end
 
   on_linux do
     on_arm do
       url "#{base}/desertant-linux-arm64.tar.gz"
-      sha256 "f4505fd960845cd8262dc35f6272190c1417ea3fd42d2b731d1a91ba720e81a2"
+      sha256 "b7a3f8855dda8be9961541e0f66ea259babf1b0e7c7e8c1413423b52cf153211"
     end
     on_intel do
       url "#{base}/desertant-linux-x86_64.tar.gz"
-      sha256 "ac7eddaf57b9c62fdf7f4f1ec31125e57e9b3927d1aa44363e962f23623ccbea"
+      sha256 "fac3959aa4b1b7bd587fa46e5b52b4de584cf4257417016451c9919ae3f8f7f3"
     end
   end
 
@@ -35,7 +35,7 @@ class Desertant < Formula
   depends_on macos: :sonoma
 
   def install
-    # The binary looks for mlx.metallib (macOS) or libLiteRt.so (Linux) beside itself.
+    # The binary looks for its resource bundles and fonts beside itself.
     libexec.install Dir["*"]
     bin.install_symlink libexec/"desertant"
     bin.install_symlink libexec/"desertant" => "da"
@@ -43,6 +43,18 @@ class Desertant < Formula
 
   # The model cache under ~/Library/Caches/desert-ant-models is shared with every
   # Desert Ant app, so uninstalling desertant leaves it in place.
+
+  def caveats
+    <<~EOS
+      Run guided setup to detect your hardware and pick your first local model:
+        da init
+
+      Or jump straight into web chat, terminal chat, or Benchmark:
+        da serve --open
+        da chat
+        da bench --ui
+    EOS
+  end
 
   test do
     assert_match "desert-ant-core", shell_output("#{bin}/desertant --version")
