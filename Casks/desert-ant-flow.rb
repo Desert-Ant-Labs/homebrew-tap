@@ -1,6 +1,6 @@
 cask "desert-ant-flow" do
-  version "0.0.5"
-  sha256 "88da55a9a49e987e0176267f671b2ef1ddce21bef2d7849847402db9488d2492"
+  version "0.0.6"
+  sha256 "15edb8cdf7b70ed0716f502c73c555d356a32ff230ee70a75c46bc9d1d6f1e26"
 
   url "https://github.com/Desert-Ant-Labs/demo-flow/releases/download/v#{version}/Desert-Ant-Flow-#{version}.dmg"
   name "Desert Ant Flow"
