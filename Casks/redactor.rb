@@ -1,6 +1,6 @@
 cask "redactor" do
-  version "1.0.8"
-  sha256 "d6ec3a0809916121877e032996090d1d3107e7431c535bc06579d951cfbfae4a"
+  version "1.0.9"
+  sha256 "fb927319a2784e8abf8d96082c4d5ef3c3e8fff91badb79ec47cc8003400b09c"
 
   url "https://github.com/Desert-Ant-Labs/demo-redactor/releases/download/v#{version}/Redactor-#{version}.dmg"
   name "Redactor"
