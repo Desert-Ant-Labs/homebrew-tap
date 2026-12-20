@@ -1,6 +1,6 @@
 cask "clipper" do
-  version "1.0.9"
-  sha256 "c67e5529ba66f5a3035b7012429f578a0f6b8dd37ef9d5ad185ca2d08c691cbb"
+  version "1.0.10"
+  sha256 "bef35e640dd6f2cf4659123f1d2d5582a2cf45d76b2e0137c5231ff2ae5ceae1"
 
   url "https://github.com/Desert-Ant-Labs/demo-clipper/releases/download/v#{version}/Clipper-#{version}.dmg"
   name "Clipper"
