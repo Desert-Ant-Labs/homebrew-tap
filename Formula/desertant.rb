@@ -2,28 +2,28 @@
 # the version and checksums (Tools/render-formula), and Tools/publish-formula puts
 # the result in Desert-Ant-Labs/homebrew-tap.
 class Desertant < Formula
-  desc "Runs Desert Ant Labs on-device models from the terminal"
-  homepage "https://github.com/Desert-Ant-Labs/desert-ant-cli"
-  version "1.0.9"
-  license "MIT"
+  desc "Run local LLMs and Desert Ant Labs on-device models on your machine"
+  homepage "https://desertant.com"
+  version "1.1.0"
+  license :cannot_represent
 
   base = "https://github.com/Desert-Ant-Labs/desert-ant-cli/releases/download/v#{version}"
 
   on_macos do
     on_arm do
       url "#{base}/desertant-darwin-arm64.tar.gz"
-      sha256 "b80d42b0b65608b75996c0e3c5f85a3baa63047b3393b039ebd99cd42b824af7"
+      sha256 "a89ca613c11e7d4ec6fc8f6ffc90854fec4551750966fea21af92c03d462e9f8"
     end
   end
 
   on_linux do
     on_arm do
       url "#{base}/desertant-linux-arm64.tar.gz"
-      sha256 "680158ae08ffa942a2241b11dc7626d066aacc9afc4cd157b11ffe9d3254bd6c"
+      sha256 "b78ac3c6420fb5b912df8c46e9d6200a267d55f78e0f4245530fad041f1abd3e"
     end
     on_intel do
       url "#{base}/desertant-linux-x86_64.tar.gz"
-      sha256 "128001ab115cc971da08f2b30f53c6303f96f9f60635141cfb1622135dde9351"
+      sha256 "76ddeb221b9893eacc0b843d4b2e2e12f84ee9565052dbf43460e7f1f0b4411d"
     end
   end
 
