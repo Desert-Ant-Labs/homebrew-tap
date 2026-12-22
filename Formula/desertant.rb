@@ -4,7 +4,7 @@
 class Desertant < Formula
   desc "Run local LLMs and Desert Ant Labs on-device models on your machine"
   homepage "https://desertant.com"
-  version "1.1.5"
+  version "1.1.6"
   license :cannot_represent
 
   base = "https://github.com/Desert-Ant-Labs/desert-ant-cli/releases/download/v#{version}"
@@ -12,18 +12,18 @@ class Desertant < Formula
   on_macos do
     on_arm do
       url "#{base}/desertant-darwin-arm64.tar.gz"
-      sha256 "c72debdba20648cbe041177fdf220b286f8dcbc772458f90efd3d722283b2730"
+      sha256 "311a78c95845c931b71ac84a1afcc087e8b551ba2e37b2218a7b6d5186b70e92"
     end
   end
 
   on_linux do
     on_arm do
       url "#{base}/desertant-linux-arm64.tar.gz"
-      sha256 "a8619611c3fd68f170db72a5049f329d2dc6edf44f48f6e9443b7944b124a717"
+      sha256 "28f29612d536acf4893ac1f152edb9c00f3ceabd7634654b4c3f7b1cd65de6b9"
     end
     on_intel do
       url "#{base}/desertant-linux-x86_64.tar.gz"
-      sha256 "4e9c743f7f0be2d1bb687363c0ee7713c4b9e9f427a6b0fb5fc9304f79d3338f"
+      sha256 "0b10152ac0510924baaf723263fb847db1dab7d0abf245ffbc1070033f4c66d9"
     end
   end
 
