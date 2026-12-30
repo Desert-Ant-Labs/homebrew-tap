@@ -4,26 +4,28 @@
 class Desertant < Formula
   desc "Run local LLMs and Desert Ant Labs on-device models on your machine"
   homepage "https://desertant.com"
-  version "1.5.2"
+  version "1.5.3"
   license :cannot_represent
 
   base = "https://github.com/Desert-Ant-Labs/desert-ant-cli/releases/download/v#{version}"
 
   on_macos do
+    depends_on macos: :sonoma
+
     on_arm do
       url "#{base}/desertant-darwin-arm64.tar.gz"
-      sha256 "14718d42c6656729345747d871e4194953447bbcb37ad8b6411978eae7cc220a"
+      sha256 "0add32d9b8286a713c0d45760254f39d1f67ffe02ae1870c384c54cf93a6ae41"
     end
   end
 
   on_linux do
     on_arm do
       url "#{base}/desertant-linux-arm64.tar.gz"
-      sha256 "cdc69680968bd43b0fc47deca46a66a739482559a85b5fa2b99c2bb752644609"
+      sha256 "f493353f70a156d4722d8e1b3be0e64e16f5f7937809bf6cd4fcf17c3cbc020c"
     end
     on_intel do
       url "#{base}/desertant-linux-x86_64.tar.gz"
-      sha256 "6f8f6e1d271d8ebc989b8dbe1a7bfd95d581ebb4817327b8038ab5e97c246328"
+      sha256 "29725b490554632c613320d1c1aa4eaa29696c77388cbc9ea77b097e2a5ef7b1"
     end
   end
 
@@ -31,8 +33,6 @@ class Desertant < Formula
     url :stable
     strategy :github_latest
   end
-
-  depends_on macos: :sonoma
 
   def install
     # The binary looks for its resource bundles and fonts beside itself.
